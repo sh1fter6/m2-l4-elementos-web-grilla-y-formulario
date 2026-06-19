@@ -1,0 +1,30 @@
+.carousel-item {
+    background-size: cover;
+}
+
+.carousel-item img {
+    max-height: 350px;
+    object-fit: contain;
+    backdrop-filter: blur(4px);
+}
+
+/* Ajuste para el logo del navbar */
+.navbar-brand img {
+    max-height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+body {
+    background-color: #000;
+}
+
+.card-img-top {
+    object-position: top;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    /*Sin esto la caja inferior se sale en las esquinas. Con esto el borde se ve redondeado y cualquier contenido siempre se ve  dentro*/
+}
